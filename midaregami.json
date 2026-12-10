@@ -23,11 +23,13 @@
    "url": "https://www.aozora.gr.jp/cards/000885/card51307.html"
   }
  ],
- "status": "未校正",
+ "status": "下校正済み",
  "license": {
   "text": "CC0 1.0"
  },
- "translation": null,
+ "translation": {
+  "count": 405
+ },
  "blocks": [
   {
    "id": "midaregami-000001",
@@ -7990,7 +7992,7 @@
   "blocks": 405,
   "chars": 10687,
   "poems": 399,
-  "yaku": 0,
+  "yaku": 405,
   "editions": 1,
   "updated": "2026-11-21",
   "updated_at": "2026-11-21T19:18:35+09:00"
